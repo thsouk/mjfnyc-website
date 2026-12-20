@@ -17,7 +17,7 @@ It has no navigation, no forms and no third-party services; every button is a `m
 | 5 | Curatorial Team | teal | 3 cards (photo with teal tint, name in Radley italic, role) |
 | 6 | History + Past Artists | cream | *Five editions. One clear idea.*, copy, "Past Artists" + list of 21 acts |
 | 7 | Support | teal | "Support the return of" / *MJF NYC*, copy, 7 funding items |
-| 8 | Contact | teal | *Get in touch*, email, Instagram, city, logo |
+| 8 | Contact | teal | *Get in touch*, email, Instagram handle, city, logo |
 | – | Footer | Canva's "Designed with Canva" bar | replace with the festival's own footer |
 
 ### Design tokens (measured from the live page)
@@ -83,7 +83,8 @@ The copy is kept word for word, except for these formatting slips, which are fix
 - "Marketing and press Documentation" split into two items.
 - Missing commas in the past-artists list ("Antonio Lizana Quartet, Tarek Yamani Trio, Arooj Aftab, …").
 - "Founded in 2017 Mediterranean…" → "Founded in 2017, Mediterranean…".
-- Email address and Instagram handle become working links; mailto buttons get a pre-filled subject line.
+- The email address becomes a working link; mailto buttons get a pre-filled subject line.
+- The Instagram link is removed: it pointed to the wrong account. Add the correct one when known.
 
 Not changed (needs the festival's decision): the **application deadline of 1 July 2026 has passed**
 while the page says "Applications are now open". Flagged in the audit.

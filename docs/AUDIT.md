@@ -62,7 +62,7 @@ Mobile figures use Lighthouse's simulated slow-4G phone, which is how Google sco
 | S2 | No meta description, so search results and shares show an arbitrary snippet. | ✅ |
 | S3 | No share image (`og:image`) and no Twitter card: links shared on WhatsApp, Instagram DMs, Facebook, X, Slack or iMessage show no preview picture. | ✅ 1200×630 share card. |
 | S4 | No `robots.txt` or `sitemap.xml` (both 404). | ✅ (sitemap is written when you run `npm run set-url`) |
-| S5 | No structured data, so Google cannot see it is a festival, when it happens, or its Instagram. | ✅ `Festival` + `Organization` JSON-LD. |
+| S5 | No structured data, so Google cannot see it is a festival, or when it happens. | ✅ `Festival` + `Organization` JSON-LD. |
 | S6 | Text drawn by script and headings missing (A1), so crawlers see a weak outline. | ✅ |
 | S7 | On a `*.my.canva.site` subdomain: the festival doesn't own the address, and moving later loses any search ranking it builds. | ◑ Rebuild deploys anywhere; attach the festival's own domain in Cloudflare. |
 
@@ -76,7 +76,7 @@ Mobile figures use Lighthouse's simulated slow-4G phone, which is how Google sco
 | K4 | Past-artists list is missing commas: "Antonio Lizana Quartet Tarek Yamani Trio Arooj Aftab, …" | ✅ commas added |
 | K5 | "Founded in 2017 Mediterranean Jazz Festival NYC…" needs a comma after 2017. | ✅ |
 | K6 | Stray invisible letters "R" and "S" in the hero (cream text on cream), which screen readers announce. | ✅ removed |
-| K7 | Email and Instagram handle in "Get in touch" are plain text, not links. | ✅ linked |
+| K7 | Email address in "Get in touch" is plain text, not a link. The Instagram handle shown (@mjfnyc) is not the festival's correct account. | ✅ email linked; incorrect Instagram handle removed. Add the right account to the contact section and footer when confirmed. |
 | K8 | "Support the Festival" (hero) opens an email instead of going to the Support section. | ✅ jumps to Support |
 | K9 | No dates, venue or tickets yet for an event five to six weeks away. "The full lineup will be announced soon." If dates are fixed, publish them: it's the first thing visitors look for. | ⚠️ content needed |
 | K10 | No partner/sponsor logos, past-edition photos, video or press quotes, although the copy talks about five editions at DROM. Social proof helps the partnership ask. | ⚠️ content needed |
