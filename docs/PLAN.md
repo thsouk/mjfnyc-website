@@ -34,8 +34,12 @@ It has no navigation, no forms and no third-party services; every button is a `m
 | Names | Radley Italic 28px | team names |
 | Buttons | Canva Sans Bold 16px | Apply Now / Become a Partner |
 
-Layout: 1440px design canvas; content column about 820px centred; sections are 768px tall at desktop.
-Motion: sections fade and rise in on scroll; ellipse and underline "draw on" (Lottie in the original).
+Layout: 1366 × 768 px design canvas per section (section 3 is 1020 px), stored in the page's embedded design data.
+Canva renders it three ways: fixed and centred at 1366 px and wider; scaled by width/1366 from 1025 to 1365 px;
+and a responsive mode at 1024 px and below, where text shrinks on a curve, gaps compress and text boxes wrap at
+the narrower of 92% of the screen and their desktop width.
+Motion: sections fade and rise in on scroll; the ellipse (5 s) and underline (4 s) loop forever: draw, hold, erase, pause.
+Team photos are shown at 59% opacity over the teal background, which gives them their tint.
 
 ### Fonts and licensing
 
@@ -43,17 +47,25 @@ Motion: sections fade and rise in on scroll; ellipse and underline "draw on" (Lo
 |----------|---------|--------------|
 | Libre Baskerville | OFL (free) | **Libre Baskerville** (same font), self-hosted |
 | Radley | OFL (free) | **Radley Italic** (same font), self-hosted |
-| Codec Pro (Zetafonts) | Commercial, licensed to Canva only | **Outfit** (regular) + **Archivo Expanded 800** (heavy), self-hosted |
-| Canva Sans (Colophon) | Custom for Canva only | **Outfit 600** |
-| Unnamed italic serif ("Team") | Unknown | **Radley Italic** |
+| Codec Pro (Zetafonts) | Commercial, licensed to Canva only | **Montserrat** 600 (regular) and 900 (heavy) |
+| Canva Sans (Colophon) | Custom for Canva only | **SUSE** 700 |
+| Unnamed upright serif ("Team") | Unknown | **Alike** |
+
+Stand-ins were chosen by rendering ~85 free fonts next to the originals and scoring pixel overlap, then checked by eye.
+Each is sized so its lines are as wide as the original's (5–9% larger; Alike 3% smaller), so headings break where Canva's do.
 
 The Canva-only fonts and Canva's Lottie graphics are not re-used: they are licensed for use inside Canva.
 The hand-drawn ellipse and underlines are redrawn as original inline SVG.
 
 ## 2. Architecture
 
-- **Plain HTML + CSS + ~40 lines of vanilla JS.** No framework, no build step: the site is one page of copy,
+- **Plain HTML + CSS + ~20 lines of vanilla JS.** No framework, no build step: the site is one page of copy,
   and the original's 4.8 MB of JavaScript is the main thing to get rid of.
+- **Layout matched to the original at every width.** `tools/gen_layout.py` reads Canva's measured geometry
+  (`tools/canva-measurements.json`: every block's position and font size at 17 widths from 360 to 1366 px) and writes
+  `public/assets/layout.css`: canvas units above 1024 px, linear interpolation between measured widths below.
+  Container-query units (`cqw`) keep scrollbars out of the maths. Checked at widths that were not measured:
+  section heights match exactly and blocks sit within 4 px, except where the copy deliberately differs.
 - **Cloudflare Workers with static assets** (Cloudflare's recommended target for new static sites;
   Pages is in maintenance). `wrangler.jsonc` points `assets.directory` at `public/`; no Worker script.
 - `public/_headers` sets security headers (CSP, HSTS, Referrer-Policy, Permissions-Policy, X-Content-Type-Options)

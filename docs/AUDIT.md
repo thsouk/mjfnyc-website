@@ -8,13 +8,13 @@ The last column of each table says whether the hand-coded rebuild in this reposi
 
 | Lighthouse | Original (mobile) | Original (desktop) | Rebuild (mobile) | Rebuild (desktop) |
 |---|---|---|---|---|
-| Performance | **54** | 78 | **99** | 100 |
+| Performance | **54** | 78 | **97** | 100 |
 | Accessibility | 94 | 94 | **100** | 100 |
 | Best practices | 96 | 96 | **100** | 100 |
 | SEO | **45** | 45 | **100** | 100 |
-| Largest Contentful Paint | **14.1 s** | 2.4 s | 2.0 s | 0.4 s |
-| Page weight | **3,040 KB** | 2,721 KB | 186 KB | 212 KB |
-| Requests | 100 | 94 | 10 | 13 |
+| Largest Contentful Paint | **14.1 s** | 2.4 s | 2.4 s | 0.5 s |
+| Page weight | **3,040 KB** | 2,721 KB | 319 KB | 262 KB |
+| Requests | 100 | 94 | 15 | 15 |
 | axe-core violations | n/a | n/a | **0** | **0** |
 
 Mobile figures use Lighthouse's simulated slow-4G phone, which is how Google scores pages.
@@ -34,9 +34,9 @@ Mobile figures use Lighthouse's simulated slow-4G phone, which is how Google sco
 | # | Finding | Evidence | Rebuild |
 |---|---|---|---|
 | P1 | 4.8 MB of JavaScript (≈1.2 MB compressed) to show a single page of text. One bundle alone is 1.04 MB compressed. 851 KB of it is unused. | Lighthouse "Reduce unused JavaScript"; 4.0 s script execution, 5.8 s main-thread work on mobile. | ✅ 1 KB of JS, not needed for the page to work. |
-| P2 | First text appears after 10.4 s and the main content after 14.1 s on a mid-range phone, because content is drawn by JavaScript. | Lighthouse FCP 10.4 s, LCP 14.1 s, TTI 14.3 s. | ✅ Content is in the HTML: LCP 2.0 s mobile, 0.4 s desktop. |
+| P2 | First text appears after 10.4 s and the main content after 14.1 s on a mid-range phone, because content is drawn by JavaScript. | Lighthouse FCP 10.4 s, LCP 14.1 s, TTI 14.3 s. | ✅ Content is in the HTML: LCP 2.4 s mobile, 0.5 s desktop. |
 | P3 | Images are oversized PNG/JPEG. The 80 px logo is an 800×800 PNG of 452 KB. | "Properly size images" 611 KB; "next-gen formats" 515 KB. | ✅ WebP at display size with `srcset`; logo 9 KB. |
-| P4 | 610 KB of fonts across 10+ files, including scripts the page never uses (Arabic, Hebrew, Devanagari, Vietnamese). | Network log. | ✅ 5 Latin WOFF2 files, 153 KB total, preloaded. |
+| P4 | 610 KB of fonts across 10+ files, including scripts the page never uses (Arabic, Hebrew, Devanagari, Vietnamese). | Network log. | ✅ 7 Latin WOFF2 files, about 190 KB, two of them preloaded. |
 | P5 | 91 assets have short cache lifetimes. | "Serve static assets with an efficient cache policy". | ✅ Fonts cached for a year (`immutable`), images 30 days. |
 | P6 | 819 DOM nodes and console errors (`rect-element is not present in the container`). | Lighthouse; browser console. | ✅ ~150 nodes, clean console. |
 
@@ -48,7 +48,7 @@ Mobile figures use Lighthouse's simulated slow-4G phone, which is how Google sco
 | A2 | **Reading order is scrambled.** In the page source each heading comes *after* its paragraph ("Founded in 2017…" is read before "Intro"; the team members before "Curatorial Team"). | Word-level diff of DOM text vs. visual order. | ✅ Source order matches visual order. |
 | A3 | **Low colour contrast on body text.** Teal `#0097B2` on cream is 3.06:1; cream on teal is 3.06:1; navy `#00357A` on teal is 3.39:1. AA needs 4.5:1 for text under 24 px (18.7 px bold). Affected: links, "Application Guidelines", button labels, all body text in the teal sections, team roles. | Contrast calculation. | ✅ Brand teal kept for backgrounds and large headings (which pass at 3:1); small text uses `#007489` on cream (4.8:1) and `#00163A` on teal (5.2:1). |
 | A4 | **Images have no `alt` text** (logo and all three team photos). | Lighthouse, axe. | ✅ Descriptive alt text; the decorative repeat logo has `alt=""`. |
-| A5 | **Tagline is ~10 px on phones.** Canva scales the whole desktop canvas down, so the hero tagline renders at about 10 px. | Mobile line-box measurement. | ✅ Real responsive layout; body text never below 15 px. |
+| A5 | **Tagline is ~8–10 px on phones.** Canva shrinks the hero tagline to fit on one line, so it renders at about 8 px at 390 px wide. | Mobile line-box measurement. | ⚠️ Kept as in the original, at the festival's request for an identical look. One setting in `tools/gen_layout.py` (`MIN_FONT`) gives it a 12 px floor. |
 | A6 | **Small tap targets.** "Contact us" and "Support the Festival" are 17 px tall on phones (WCAG 2.2 asks for 24 px; 44 px is the usual guidance). | Mobile measurement. | ✅ Hero links, buttons and footer links are all 44 px or taller. |
 | A7 | Lists are not lists: guidelines, programme and funding items are lines of text or run-on sentences. | DOM. | ✅ `<ul>` lists. |
 | A8 | No skip link, no landmarks except `<main>`, no visible focus style of the site's own, animations ignore "reduce motion". | DOM / CSS. | ✅ Skip link, header/main/footer, strong focus ring, `prefers-reduced-motion` respected. |

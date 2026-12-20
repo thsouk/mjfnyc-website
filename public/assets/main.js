@@ -1,16 +1,9 @@
-// Scroll reveal + hand-drawn stroke animation. The page is fully usable without this file.
+// Section fade-in on scroll and the footer year. The page works fully without this file.
 (function () {
-  var root = document.documentElement;
-  root.classList.add('js');
+  document.documentElement.classList.add('js');
 
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
-
-  // The hero is on screen at load: draw its strokes straight away.
-  var hero = document.querySelector('.hero');
-  requestAnimationFrame(function () {
-    requestAnimationFrame(function () { if (hero) hero.classList.add('is-drawn'); });
-  });
 
   var items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) {
