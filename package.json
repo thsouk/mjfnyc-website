@@ -1,0 +1,13 @@
+{
+  "name": "mjfnyc",
+  "private": true,
+  "description": "Mediterranean Jazz Festival NYC website (static, Cloudflare Workers)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "set-url": "node scripts/set-site-url.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

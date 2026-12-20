@@ -1,0 +1,14 @@
+// Cloudflare Workers — static assets only (no Worker script).
+// Deploy: npx wrangler deploy   ·   Local preview: npx wrangler dev
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mjfnyc",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}
