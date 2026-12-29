@@ -55,14 +55,6 @@ BLOCKS = {
         ('.b-s2-p1', 'T:Founded', 'text', {'f': 1, 'r': BODY_R}),
         ('.b-s2-h2', 'T:A festival', 'text', {'f': 1, 'r': 1.38}),
         ('.b-s2-p2', 'T:The Mediterranean has', 'text', {'f': 1, 'r': BODY_R})],
-    3: [('.b-s3-h', 'T:Call for Artists', 'text', {'f': F_HEAVY['Call for Artists'], 'r': 1.38}),
-        ('.b-s3-body', 'T:Applications', 'text', {'f': 1, 'r': BODY_R}),
-        ('.b-s3-btn', 'A:Apply Now', 'button', {'label': 'T:Apply Now'}),
-        ('.b-s3-guide', 'T:Artist or ensemble', 'text', {'f': 1, 'r': BODY_R})],
-    4: [('.b-s4-h', 'T:The 6th Edition', 'text', {'f': F_HEAVY['The 6th Edition'], 'r': 1.38}),
-        ('.b-s4-sub', 'T:- New York City', 'text', {'f': 1, 'r': 1.397}),
-        ('.b-s4-body', 'T:After a pause', 'text', {'f': 1, 'r': BODY_R}),
-        ('.b-s4-btn', 'A:Become a Partner', 'button', {'label': 'T:Become a Partner'})],
     5: [('.b-s5-cur', 'T:Curatorial', 'left-text', {'f': F_CUR, 'r': 1.059}),
         ('.b-s5-team', 'T:Team', 'left-text', {'f': F_TEAM, 'r': 1.049}),
         ('.b-s5-ul', 'IMG:thin-line', 'left-box', {}),
@@ -84,7 +76,7 @@ BLOCKS = {
         ('.b-s8-logo', 'IMG:b71a15d5.png', 'img', {})],
 }
 MIN_FONT = {}  # e.g. {'.b-tagline': 12} to keep the tagline readable; Canva shrinks it to ~8 px on phones
-SECTION_SEL = {1: '.s1', 2: '.s2', 3: '.s3', 4: '.s4', 5: '.s5', 6: '.s6', 7: '.s7', 8: '.s8'}
+SECTION_SEL = {1: '.s1', 2: '.s2', 5: '.s5', 6: '.s6', 7: '.s7', 8: '.s8'}  # 3 and 4 were removed from the page
 
 
 def values(w):
@@ -169,8 +161,8 @@ def desktop_css():
     lines = ['/* >= 1025 px: the 1366 px desktop canvas, scaled by width/1366 below 1366 px */',
              '.page > * { --u: min(1px, 100cqw / 1366); }',
              '/* on the desktop canvas these sit on one line; on narrower layouts they wrap like the original */',
-             '.b-kicker, .b-s2-h2, .b-s4-h, .b-s6-h1 { white-space: nowrap; }',
-             '@container page (width <= 1024px) { .b-kicker, .b-s2-h2, .b-s4-h, .b-s6-h1 { white-space: normal; } }']
+             '.b-kicker, .b-s2-h2, .b-s6-h1 { white-space: nowrap; }',
+             '@container page (width <= 1024px) { .b-kicker, .b-s2-h2, .b-s6-h1 { white-space: normal; } }']
     for sel, props in vals.items():
         decl = []
         for k, v in props.items():
@@ -218,15 +210,12 @@ def static_css():
     rules += [
         '.b-tagline, .b-lede, .body { margin-left: auto; margin-right: auto; }',
         '.canvas > *, .frame, .person__text { position: relative; }',
-        '.b-s3-guide { padding-bottom: 1lh; } /* the original ends this block with an empty line */',
         '.canvas > *, .b-s5-n1, .b-s5-n2, .b-s5-n3, .frame { max-width: 100%; }',
         '/* one-line headings: Canva sizes their boxes to the text, so never wrap them */',
-        '.b-tagline, .b-s2-h1, .b-s3-h, .b-s4-sub, .b-s5-cur, .b-s5-team, .b-s6-h2, .b-s7-k, .b-s7-n, .b-s8-h { white-space: nowrap; }',
+        '.b-tagline, .b-s5-cur, .b-s5-team, .b-s6-h2, .b-s7-k, .b-s7-n, .b-s8-h { white-space: nowrap; }',
         '.b-s7-k, .b-s7-n { margin-left: auto; margin-right: auto; max-width: 100%; }',
         '.b-links .hero-link--support { --x: var(--x1); }',
         '.b-links .hero-link--contact { --x: var(--x2); }',
-        '.b-s3-btn, .b-s4-btn { height: var(--bh); }',
-        '.b-s3-btn .button, .b-s4-btn .button { width: var(--bw); height: var(--bh); font-size: var(--bfs); line-height: 1.257; }',
         '.team-grid { display: grid; grid-template-columns: repeat(3, var(--col)); column-gap: var(--gap); }',
         '.frame { width: 100%; margin-left: auto; margin-right: auto; }',
         '.person__text { margin-left: auto; margin-right: auto; }',

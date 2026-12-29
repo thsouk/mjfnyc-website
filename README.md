@@ -12,6 +12,7 @@ public/                  ← everything that gets deployed
   robots.txt
   assets/styles.css      fonts, colours, typography, components
   assets/layout.css      sizes and spacing per screen width (GENERATED, see below)
+  assets/program.css     2027 Program & Tickets section (hand-written, poster style)
   assets/main.js         section fade-in on scroll (optional)
   assets/fonts/          Libre Baskerville, Radley, Montserrat, SUSE, Alike (SIL OFL, Latin subset)
   assets/img/            team photos, logo, share image (WebP/PNG)
@@ -105,5 +106,6 @@ All text is in `public/index.html`, in page order. Colours are CSS variables at 
 `assets/img/` and update the `<img>` tag; its crop is set per person in `styles.css` (`.person--1 .frame img` …).
 Longer or shorter copy is fine: sections grow to fit, they never clip.
 
-**Needs attention:** the Call for Artists still says applications are open with a deadline of July 1st, 2026.
-See `docs/AUDIT.md` (C2).
+**Program & Tickets** (January 2027) is in `public/index.html` under `id="program"`, with the poster images in
+`assets/img/poster-2027-*.webp`. Ticket links appear twice: on each Get Tickets button and in the structured data
+(`"offers"`) in the page head.

@@ -9,12 +9,6 @@
 .b-s2-p1 { line-height: 1.375; }
 .b-s2-h2 { line-height: 1.38; }
 .b-s2-p2 { line-height: 1.375; }
-.b-s3-h { line-height: 1.2825; }
-.b-s3-body { line-height: 1.375; }
-.b-s3-guide { line-height: 1.375; }
-.b-s4-h { line-height: 1.3007; }
-.b-s4-sub { line-height: 1.397; }
-.b-s4-body { line-height: 1.375; }
 .b-s5-cur { line-height: 0.9851; }
 .b-s5-team { line-height: 1.0848; }
 .b-s6-h1 { line-height: 1.38; }
@@ -28,15 +22,12 @@
 .b-s8-body { line-height: 1.375; }
 .b-tagline, .b-lede, .body { margin-left: auto; margin-right: auto; }
 .canvas > *, .frame, .person__text { position: relative; }
-.b-s3-guide { padding-bottom: 1lh; } /* the original ends this block with an empty line */
 .canvas > *, .b-s5-n1, .b-s5-n2, .b-s5-n3, .frame { max-width: 100%; }
 /* one-line headings: Canva sizes their boxes to the text, so never wrap them */
-.b-tagline, .b-s2-h1, .b-s3-h, .b-s4-sub, .b-s5-cur, .b-s5-team, .b-s6-h2, .b-s7-k, .b-s7-n, .b-s8-h { white-space: nowrap; }
+.b-tagline, .b-s5-cur, .b-s5-team, .b-s6-h2, .b-s7-k, .b-s7-n, .b-s8-h { white-space: nowrap; }
 .b-s7-k, .b-s7-n { margin-left: auto; margin-right: auto; max-width: 100%; }
 .b-links .hero-link--support { --x: var(--x1); }
 .b-links .hero-link--contact { --x: var(--x2); }
-.b-s3-btn, .b-s4-btn { height: var(--bh); }
-.b-s3-btn .button, .b-s4-btn .button { width: var(--bw); height: var(--bh); font-size: var(--bfs); line-height: 1.257; }
 .team-grid { display: grid; grid-template-columns: repeat(3, var(--col)); column-gap: var(--gap); }
 .frame { width: 100%; margin-left: auto; margin-right: auto; }
 .person__text { margin-left: auto; margin-right: auto; }
@@ -44,8 +35,8 @@
 /* >= 1025 px: the 1366 px desktop canvas, scaled by width/1366 below 1366 px */
 .page > * { --u: min(1px, 100cqw / 1366); }
 /* on the desktop canvas these sit on one line; on narrower layouts they wrap like the original */
-.b-kicker, .b-s2-h2, .b-s4-h, .b-s6-h1 { white-space: nowrap; }
-@container page (width <= 1024px) { .b-kicker, .b-s2-h2, .b-s4-h, .b-s6-h1 { white-space: normal; } }
+.b-kicker, .b-s2-h2, .b-s6-h1 { white-space: nowrap; }
+@container page (width <= 1024px) { .b-kicker, .b-s2-h2, .b-s6-h1 { white-space: normal; } }
 .s1 { min-height: calc(768 * var(--u)); }
 .b-logo { margin-top: calc(35.1 * var(--u)); width: calc(83.5 * var(--u)); height: calc(83.5 * var(--u)); left: calc(0.05 * var(--u)); }
 .b-title { margin-top: calc(19.6 * var(--u)); font-size: calc(66.224 * var(--u)); width: calc(634.6 * var(--u)); left: calc(-11.1 * var(--u)); }
@@ -58,16 +49,6 @@
 .b-s2-p1 { margin-top: calc(30.1 * var(--u)); font-size: calc(16 * var(--u)); width: calc(824.8 * var(--u)); left: calc(0 * var(--u)); }
 .b-s2-h2 { margin-top: calc(73.8 * var(--u)); font-size: calc(33.36 * var(--u)); width: calc(464.3 * var(--u)); left: calc(-0.05 * var(--u)); }
 .b-s2-p2 { margin-top: calc(30 * var(--u)); font-size: calc(16 * var(--u)); width: calc(824.8 * var(--u)); left: calc(0 * var(--u)); }
-.s3 { min-height: calc(1020 * var(--u)); }
-.b-s3-h { margin-top: calc(75.4 * var(--u)); font-size: calc(35.852 * var(--u)); width: calc(917.6 * var(--u)); left: calc(0 * var(--u)); }
-.b-s3-body { margin-top: calc(62 * var(--u)); font-size: calc(16 * var(--u)); width: calc(933.2 * var(--u)); left: calc(0 * var(--u)); }
-.b-s3-btn { margin-top: calc(65.1 * var(--u)); --bw: calc(132.3 * var(--u)); --bh: calc(68 * var(--u)); --bfs: calc(17.548 * var(--u)); left: calc(-0.05 * var(--u)); }
-.b-s3-guide { margin-top: calc(65.1 * var(--u)); font-size: calc(16 * var(--u)); width: calc(940 * var(--u)); left: calc(0 * var(--u)); }
-.s4 { min-height: calc(768 * var(--u)); }
-.b-s4-h { margin-top: calc(142.6 * var(--u)); font-size: calc(35.353 * var(--u)); width: calc(917.6 * var(--u)); left: calc(-5.3 * var(--u)); }
-.b-s4-sub { margin-top: calc(1.8 * var(--u)); font-size: calc(29.35 * var(--u)); width: calc(216.1 * var(--u)); left: calc(-5.35 * var(--u)); }
-.b-s4-body { margin-top: calc(79.8 * var(--u)); font-size: calc(16 * var(--u)); width: calc(824.8 * var(--u)); left: calc(-5.4 * var(--u)); }
-.b-s4-btn { margin-top: calc(82.6 * var(--u)); --bw: calc(132.3 * var(--u)); --bh: calc(68 * var(--u)); --bfs: calc(17.548 * var(--u)); left: calc(-0.05 * var(--u)); }
 .s5 { min-height: calc(768 * var(--u)); }
 .b-s5-cur { margin-top: calc(94.3 * var(--u)); font-size: calc(45.677 * var(--u)); margin-left: calc(263.6 * var(--u)); }
 .b-s5-team { margin-top: calc(-1.3 * var(--u)); font-size: calc(34.116 * var(--u)); margin-left: calc(266.2 * var(--u)); }
@@ -91,7 +72,7 @@
 
 /* <= 1024 px: Canva's responsive mode, interpolated between measured widths */
 @container page (width <= 1024px) {
-  .b-title, .b-tagline, .b-kicker, .b-lede, .b-s2-h1, .b-s2-p1, .b-s2-h2, .b-s2-p2, .b-s3-h, .b-s3-body, .b-s3-guide, .b-s4-h, .b-s4-sub, .b-s4-body, .b-s6-h1, .b-s6-p1, .b-s6-h2, .b-s6-p2, .b-s7-k, .b-s7-n, .b-s7-body, .b-s8-h, .b-s8-body { width: fit-content; }
+  .b-title, .b-tagline, .b-kicker, .b-lede, .b-s2-h1, .b-s2-p1, .b-s2-h2, .b-s2-p2, .b-s6-h1, .b-s6-p1, .b-s6-h2, .b-s6-p2, .b-s7-k, .b-s7-n, .b-s7-body, .b-s8-h, .b-s8-body { width: fit-content; }
   .team-grid { display: block; margin: 0; }
   .person__text { margin-top: 0; }
 }
@@ -108,16 +89,6 @@
   .b-s2-p1 { margin-top: calc(10.5px + 0.033 * (100cqw - 360px)); font-size: calc(12.5px + 0.011 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(17.3px + 0.053 * (100cqw - 360px)); font-size: calc(26.04px + 0.023 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(10.8px + 0.033 * (100cqw - 360px)); font-size: calc(12.5px + 0.011 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
-  .s3 { min-height: calc(831.3px + 0.767 * (100cqw - 360px)); }
-  .b-s3-h { margin-top: calc(58.9px + 0.047 * (100cqw - 360px)); font-size: calc(28.019px + 0.022 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
-  .b-s3-body { margin-top: calc(13.8px + 0.047 * (100cqw - 360px)); font-size: calc(12.5px + 0.011 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(16.6px + 0.053 * (100cqw - 360px)); --bw: calc(103.4px + 0.08 * (100cqw - 360px)); --bh: calc(53.1px + 0.047 * (100cqw - 360px)); --bfs: calc(13.719px + 0.011 * (100cqw - 360px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(16.4px + 0.04 * (100cqw - 360px)); font-size: calc(12.5px + 0.011 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: 0px; }
-  .s4 { min-height: calc(637px + 0.6 * (100cqw - 360px)); }
-  .b-s4-h { margin-top: calc(111.5px + 0.087 * (100cqw - 360px)); font-size: calc(27.628px + 0.024 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: calc(-0.6px + -0.007 * (100cqw - 360px)); }
-  .b-s4-sub { margin-top: calc(14.3px + 0.02 * (100cqw - 360px)); font-size: calc(22.94px + 0.018 * (100cqw - 360px)); max-width: calc(172.205px + 0.147 * (100cqw - 360px)); left: calc(-0.75px + -0.007 * (100cqw - 360px)); }
-  .b-s4-body { margin-top: calc(7.6px + 0.04 * (100cqw - 360px)); font-size: calc(12.5px + 0.011 * (100cqw - 360px)); max-width: calc(331.2px + 0.92 * (100cqw - 360px)); left: calc(0px + -0.007 * (100cqw - 360px)); }
-  .b-s4-btn { margin-top: calc(21.3px + 0.06 * (100cqw - 360px)); --bw: calc(103.4px + 0.08 * (100cqw - 360px)); --bh: calc(53.1px + 0.047 * (100cqw - 360px)); --bfs: calc(13.719px + 0.011 * (100cqw - 360px)); left: calc(34px + 0.127 * (100cqw - 360px)); }
   .s5 { min-height: calc(1127.5px + 1.013 * (100cqw - 360px)); }
   .b-s5-cur { margin-top: calc(73.7px + 0.06 * (100cqw - 360px)); font-size: calc(35.701px + 0.029 * (100cqw - 360px)); margin-left: calc(50.8px + 0.22 * (100cqw - 360px)); }
   .b-s5-team { margin-top: -1px; font-size: calc(26.67px + 0.021 * (100cqw - 360px)); margin-left: calc(52.8px + 0.22 * (100cqw - 360px)); }
@@ -155,16 +126,6 @@
   .b-s2-p1 { margin-top: calc(11px + 0.047 * (100cqw - 375px)); font-size: calc(12.66px + 0.009 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(18.1px + 0.047 * (100cqw - 375px)); font-size: calc(26.38px + 0.017 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(11.3px + 0.04 * (100cqw - 375px)); font-size: calc(12.66px + 0.009 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: 0px; }
-  .s3 { min-height: calc(842.8px + -0.44 * (100cqw - 375px)); }
-  .b-s3-h { margin-top: calc(59.6px + 0.047 * (100cqw - 375px)); font-size: calc(28.353px + 0.022 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: calc(-0px + -0.003 * (100cqw - 375px)); }
-  .b-s3-body { margin-top: calc(14.5px + 0.047 * (100cqw - 375px)); font-size: calc(12.66px + 0.009 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(17.4px + 0.047 * (100cqw - 375px)); --bw: calc(104.6px + 0.08 * (100cqw - 375px)); --bh: calc(53.8px + 0.04 * (100cqw - 375px)); --bfs: calc(13.883px + 0.01 * (100cqw - 375px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(17px + 0.047 * (100cqw - 375px)); font-size: calc(12.66px + 0.009 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: 0px; }
-  .s4 { min-height: calc(646px + -0.607 * (100cqw - 375px)); }
-  .b-s4-h { margin-top: calc(112.8px + 0.087 * (100cqw - 375px)); font-size: calc(27.989px + 0.018 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: -0.7px; }
-  .b-s4-sub { margin-top: calc(14.6px + -0.753 * (100cqw - 375px)); font-size: calc(23.21px + 0.017 * (100cqw - 375px)); max-width: calc(174.409px + 0.119 * (100cqw - 375px)); left: -0.85px; }
-  .b-s4-body { margin-top: calc(8.2px + 0.813 * (100cqw - 375px)); font-size: calc(12.66px + 0.009 * (100cqw - 375px)); max-width: calc(345px + 0.92 * (100cqw - 375px)); left: calc(-0.1px + 0.007 * (100cqw - 375px)); }
-  .b-s4-btn { margin-top: calc(22.2px + 0.053 * (100cqw - 375px)); --bw: calc(104.6px + 0.08 * (100cqw - 375px)); --bh: calc(53.8px + 0.04 * (100cqw - 375px)); --bfs: calc(13.883px + 0.01 * (100cqw - 375px)); left: calc(35.9px + -2.393 * (100cqw - 375px)); }
   .s5 { min-height: calc(1142.7px + 0.96 * (100cqw - 375px)); }
   .b-s5-cur { margin-top: calc(74.6px + 0.053 * (100cqw - 375px)); font-size: calc(36.131px + 0.027 * (100cqw - 375px)); margin-left: calc(54.1px + 0.22 * (100cqw - 375px)); }
   .b-s5-team { margin-top: -1px; font-size: calc(26.989px + 0.02 * (100cqw - 375px)); margin-left: calc(56.1px + 0.227 * (100cqw - 375px)); }
@@ -202,16 +163,6 @@
   .b-s2-p1 { margin-top: calc(11.7px + 0.038 * (100cqw - 390px)); font-size: calc(12.79px + 0.01 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + 0.002 * (100cqw - 390px)); }
   .b-s2-h2 { margin-top: calc(18.8px + 0.054 * (100cqw - 390px)); font-size: calc(26.64px + 0.02 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + -0.002 * (100cqw - 390px)); }
   .b-s2-p2 { margin-top: calc(11.9px + 0.025 * (100cqw - 390px)); font-size: calc(12.79px + 0.01 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + 0.002 * (100cqw - 390px)); }
-  .s3 { min-height: calc(836.2px + 0.683 * (100cqw - 390px)); }
-  .b-s3-h { margin-top: calc(60.3px + 0.042 * (100cqw - 390px)); font-size: calc(28.675px + 0.02 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(-0.05px + 0.002 * (100cqw - 390px)); }
-  .b-s3-body { margin-top: calc(15.2px + 0.046 * (100cqw - 390px)); font-size: calc(12.79px + 0.01 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + 0.002 * (100cqw - 390px)); }
-  .b-s3-btn { margin-top: calc(18.1px + 0.046 * (100cqw - 390px)); --bw: calc(105.8px + 0.075 * (100cqw - 390px)); --bh: calc(54.4px + 0.037 * (100cqw - 390px)); --bfs: calc(14.036px + 0.01 * (100cqw - 390px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(17.7px + 0.05 * (100cqw - 390px)); font-size: calc(12.79px + 0.01 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + 0.002 * (100cqw - 390px)); }
-  .s4 { min-height: calc(636.9px + 0.529 * (100cqw - 390px)); }
-  .b-s4-h { margin-top: calc(114.1px + 0.079 * (100cqw - 390px)); font-size: calc(28.265px + 0.022 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(-0.7px + 0.027 * (100cqw - 390px)); }
-  .b-s4-sub { margin-top: 3.3px; font-size: calc(23.47px + 0.016 * (100cqw - 390px)); max-width: calc(176.2px + 0.132 * (100cqw - 390px)); left: calc(-0.85px + -0.004 * (100cqw - 390px)); }
-  .b-s4-body { margin-top: calc(20.4px + 0.063 * (100cqw - 390px)); font-size: calc(12.79px + 0.01 * (100cqw - 390px)); max-width: calc(358.8px + 0.92 * (100cqw - 390px)); left: calc(0px + -0.002 * (100cqw - 390px)); }
-  .b-s4-btn { margin-top: calc(23px + 0.062 * (100cqw - 390px)); --bw: calc(105.8px + 0.075 * (100cqw - 390px)); --bh: calc(54.4px + 0.037 * (100cqw - 390px)); --bfs: calc(14.036px + 0.01 * (100cqw - 390px)); left: 0px; }
   .s5 { min-height: calc(1157.1px + 0.904 * (100cqw - 390px)); }
   .b-s5-cur { margin-top: calc(75.4px + 0.054 * (100cqw - 390px)); font-size: calc(36.539px + 0.025 * (100cqw - 390px)); margin-left: calc(57.4px + 0.225 * (100cqw - 390px)); }
   .b-s5-team { margin-top: calc(-1px + -0.004 * (100cqw - 390px)); font-size: calc(27.289px + 0.019 * (100cqw - 390px)); margin-left: calc(59.5px + 0.225 * (100cqw - 390px)); }
@@ -249,16 +200,6 @@
   .b-s2-p1 { margin-top: calc(12.6px + 0.031 * (100cqw - 414px)); font-size: calc(13.02px + 0.007 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(0.05px + -0.003 * (100cqw - 414px)); }
   .b-s2-h2 { margin-top: calc(20.1px + 0.056 * (100cqw - 414px)); font-size: calc(27.12px + 0.017 * (100cqw - 414px)); max-width: calc(380.88px + 0.485 * (100cqw - 414px)); left: -0.05px; }
   .b-s2-p2 { margin-top: calc(12.5px + 0.037 * (100cqw - 414px)); font-size: calc(13.02px + 0.007 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(0.05px + -0.003 * (100cqw - 414px)); }
-  .s3 { min-height: calc(852.6px + 0.644 * (100cqw - 414px)); }
-  .b-s3-h { margin-top: calc(61.3px + 0.038 * (100cqw - 414px)); font-size: calc(29.149px + 0.018 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(0px + -0.003 * (100cqw - 414px)); }
-  .b-s3-body { margin-top: calc(16.3px + 0.044 * (100cqw - 414px)); font-size: calc(13.02px + 0.007 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(0.05px + -0.003 * (100cqw - 414px)); }
-  .b-s3-btn { margin-top: calc(19.2px + 0.05 * (100cqw - 414px)); --bw: calc(107.6px + 0.062 * (100cqw - 414px)); --bh: calc(55.3px + 0.031 * (100cqw - 414px)); --bfs: calc(14.266px + 0.009 * (100cqw - 414px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(18.9px + 0.05 * (100cqw - 414px)); font-size: calc(13.02px + 0.007 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(0.05px + -0.003 * (100cqw - 414px)); }
-  .s4 { min-height: calc(649.6px + -0.631 * (100cqw - 414px)); }
-  .b-s4-h { margin-top: calc(116px + 0.069 * (100cqw - 414px)); font-size: calc(28.785px + 0.015 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(-0.05px + -0.003 * (100cqw - 414px)); }
-  .b-s4-sub { margin-top: calc(3.3px + 0.006 * (100cqw - 414px)); font-size: calc(23.86px + 0.015 * (100cqw - 414px)); max-width: calc(179.368px + 0.095 * (100cqw - 414px)); left: calc(-0.95px + -0.006 * (100cqw - 414px)); }
-  .b-s4-body { margin-top: calc(21.9px + 0.05 * (100cqw - 414px)); font-size: calc(13.02px + 0.007 * (100cqw - 414px)); max-width: calc(380.88px + 0.92 * (100cqw - 414px)); left: calc(-0.05px + -0.003 * (100cqw - 414px)); }
-  .b-s4-btn { margin-top: calc(24.5px + 0.069 * (100cqw - 414px)); --bw: calc(107.6px + 0.062 * (100cqw - 414px)); --bh: calc(55.3px + 0.031 * (100cqw - 414px)); --bfs: calc(14.266px + 0.009 * (100cqw - 414px)); left: 0px; }
   .s5 { min-height: calc(1178.8px + 0.856 * (100cqw - 414px)); }
   .b-s5-cur { margin-top: calc(76.7px + 0.044 * (100cqw - 414px)); font-size: calc(37.141px + 0.024 * (100cqw - 414px)); margin-left: calc(62.8px + 0.225 * (100cqw - 414px)); }
   .b-s5-team { margin-top: calc(-1.1px + 0.006 * (100cqw - 414px)); font-size: calc(27.743px + 0.017 * (100cqw - 414px)); margin-left: calc(64.9px + 0.225 * (100cqw - 414px)); }
@@ -296,16 +237,6 @@
   .b-s2-p1 { margin-top: calc(13.1px + 0.04 * (100cqw - 430px)); font-size: calc(13.13px + 0.008 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(21px + 0.06 * (100cqw - 430px)); font-size: calc(27.39px + 0.016 * (100cqw - 430px)); max-width: calc(388.637px + 0.252 * (100cqw - 430px)); left: calc(-0.05px + 0.002 * (100cqw - 430px)); }
   .b-s2-p2 { margin-top: calc(13.1px + 0.04 * (100cqw - 430px)); font-size: calc(13.13px + 0.008 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: 0px; }
-  .s3 { min-height: calc(862.9px + 0.62 * (100cqw - 430px)); }
-  .b-s3-h { margin-top: calc(61.9px + 0.035 * (100cqw - 430px)); font-size: calc(29.439px + 0.017 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: calc(-0.05px + 0.003 * (100cqw - 430px)); }
-  .b-s3-body { margin-top: calc(17px + 0.05 * (100cqw - 430px)); font-size: calc(13.13px + 0.008 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(20px + 0.05 * (100cqw - 430px)); --bw: calc(108.6px + 0.065 * (100cqw - 430px)); --bh: calc(55.8px + 0.035 * (100cqw - 430px)); --bfs: calc(14.408px + 0.009 * (100cqw - 430px)); left: calc(0px + -0.003 * (100cqw - 430px)); }
-  .b-s3-guide { margin-top: calc(19.7px + 0.045 * (100cqw - 430px)); font-size: calc(13.13px + 0.008 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: 0px; }
-  .s4 { min-height: calc(639.5px + 0.47 * (100cqw - 430px)); }
-  .b-s4-h { margin-top: calc(117.1px + 0.07 * (100cqw - 430px)); font-size: calc(29.029px + 0.019 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: calc(-0.1px + -0.005 * (100cqw - 430px)); }
-  .b-s4-sub { margin-top: calc(3.4px + 0.005 * (100cqw - 430px)); font-size: calc(24.1px + 0.014 * (100cqw - 430px)); max-width: calc(180.884px + 0.117 * (100cqw - 430px)); left: calc(-1.05px + -0.003 * (100cqw - 430px)); }
-  .b-s4-body { margin-top: calc(22.7px + 0.06 * (100cqw - 430px)); font-size: calc(13.13px + 0.008 * (100cqw - 430px)); max-width: calc(395.6px + 0.92 * (100cqw - 430px)); left: calc(-0.1px + 0.005 * (100cqw - 430px)); }
-  .b-s4-btn { margin-top: calc(25.6px + 0.06 * (100cqw - 430px)); --bw: calc(108.6px + 0.065 * (100cqw - 430px)); --bh: calc(55.8px + 0.035 * (100cqw - 430px)); --bfs: calc(14.408px + 0.009 * (100cqw - 430px)); left: calc(0px + -0.003 * (100cqw - 430px)); }
   .s5 { min-height: calc(1192.5px + 0.815 * (100cqw - 430px)); }
   .b-s5-cur { margin-top: calc(77.4px + 0.045 * (100cqw - 430px)); font-size: calc(37.517px + 0.022 * (100cqw - 430px)); margin-left: calc(66.4px + 0.23 * (100cqw - 430px)); }
   .b-s5-team { margin-top: -1px; font-size: calc(28.014px + 0.016 * (100cqw - 430px)); margin-left: calc(68.5px + 0.23 * (100cqw - 430px)); }
@@ -343,16 +274,6 @@
   .b-s2-p1 { margin-top: calc(13.9px + 0.04 * (100cqw - 450px)); font-size: calc(13.3px + 0.007 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(22.2px + 0.053 * (100cqw - 450px)); font-size: calc(27.72px + 0.015 * (100cqw - 450px)); max-width: calc(393.668px + 0.207 * (100cqw - 450px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(13.9px + 0.04 * (100cqw - 450px)); font-size: calc(13.3px + 0.007 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
-  .s3 { min-height: calc(875.3px + -0.66 * (100cqw - 450px)); }
-  .b-s3-h { margin-top: calc(62.6px + 0.033 * (100cqw - 450px)); font-size: calc(29.784px + 0.016 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
-  .b-s3-body { margin-top: calc(18px + 0.047 * (100cqw - 450px)); font-size: calc(13.3px + 0.007 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(21px + 0.05 * (100cqw - 450px)); --bw: calc(109.9px + 0.06 * (100cqw - 450px)); --bh: calc(56.5px + 0.03 * (100cqw - 450px)); --bfs: calc(14.583px + 0.008 * (100cqw - 450px)); left: calc(-0.05px + 0.003 * (100cqw - 450px)); }
-  .b-s3-guide { margin-top: calc(20.6px + 0.047 * (100cqw - 450px)); font-size: calc(13.3px + 0.007 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
-  .s4 { min-height: calc(648.9px + 0.44 * (100cqw - 450px)); }
-  .b-s4-h { margin-top: calc(118.5px + 0.063 * (100cqw - 450px)); font-size: calc(29.4px + 0.016 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: calc(-0.2px + -0.007 * (100cqw - 450px)); }
-  .b-s4-sub { margin-top: calc(3.5px + -0.003 * (100cqw - 450px)); font-size: calc(24.38px + 0.013 * (100cqw - 450px)); max-width: calc(183.226px + 0.096 * (100cqw - 450px)); left: calc(-1.1px + -0.003 * (100cqw - 450px)); }
-  .b-s4-body { margin-top: calc(23.9px + 0.063 * (100cqw - 450px)); font-size: calc(13.3px + 0.007 * (100cqw - 450px)); max-width: calc(414px + 0.92 * (100cqw - 450px)); left: 0px; }
-  .b-s4-btn { margin-top: calc(26.8px + 0.06 * (100cqw - 450px)); --bw: calc(109.9px + 0.06 * (100cqw - 450px)); --bh: calc(56.5px + 0.03 * (100cqw - 450px)); --bfs: calc(14.583px + 0.008 * (100cqw - 450px)); left: calc(-0.05px + 0.003 * (100cqw - 450px)); }
   .s5 { min-height: calc(1208.8px + 0.757 * (100cqw - 450px)); }
   .b-s5-cur { margin-top: calc(78.3px + 0.043 * (100cqw - 450px)); font-size: calc(37.958px + 0.02 * (100cqw - 450px)); margin-left: calc(71px + 0.227 * (100cqw - 450px)); }
   .b-s5-team { margin-top: calc(-1px + -0.003 * (100cqw - 450px)); font-size: calc(28.343px + 0.015 * (100cqw - 450px)); margin-left: calc(73.1px + 0.23 * (100cqw - 450px)); }
@@ -390,16 +311,6 @@
   .b-s2-p1 { margin-top: calc(15.1px + 0.037 * (100cqw - 480px)); font-size: calc(13.51px + 0.006 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(23.8px + 0.057 * (100cqw - 480px)); font-size: calc(28.16px + 0.013 * (100cqw - 480px)); max-width: calc(399.884px + 0.178 * (100cqw - 480px)); left: calc(0px + -0.001 * (100cqw - 480px)); }
   .b-s2-p2 { margin-top: calc(15.1px + 0.037 * (100cqw - 480px)); font-size: calc(13.51px + 0.006 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: 0px; }
-  .s3 { min-height: calc(855.5px + -0.132 * (100cqw - 480px)); }
-  .b-s3-h { margin-top: calc(63.6px + 0.03 * (100cqw - 480px)); font-size: calc(30.268px + 0.014 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: 0px; }
-  .b-s3-body { margin-top: calc(19.4px + 0.047 * (100cqw - 480px)); font-size: calc(13.51px + 0.006 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(22.5px + 0.045 * (100cqw - 480px)); --bw: calc(111.7px + 0.05 * (100cqw - 480px)); --bh: calc(57.4px + 0.027 * (100cqw - 480px)); --bfs: calc(14.813px + 0.007 * (100cqw - 480px)); left: calc(0.05px + -0.002 * (100cqw - 480px)); }
-  .b-s3-guide { margin-top: calc(22px + 0.05 * (100cqw - 480px)); font-size: calc(13.51px + 0.006 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: calc(0px + -0.001 * (100cqw - 480px)); }
-  .s4 { min-height: calc(662.1px + -0.618 * (100cqw - 480px)); }
-  .b-s4-h { margin-top: calc(120.4px + 0.055 * (100cqw - 480px)); font-size: calc(29.867px + 0.013 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: calc(-0.4px + 0.007 * (100cqw - 480px)); }
-  .b-s4-sub { margin-top: calc(3.4px + -0.032 * (100cqw - 480px)); font-size: calc(24.78px + 0.011 * (100cqw - 480px)); max-width: calc(186.119px + 0.083 * (100cqw - 480px)); left: calc(-1.2px + -0.005 * (100cqw - 480px)); }
-  .b-s4-body { margin-top: calc(25.8px + 0.06 * (100cqw - 480px)); font-size: calc(13.51px + 0.006 * (100cqw - 480px)); max-width: calc(441.6px + 0.92 * (100cqw - 480px)); left: 0px; }
-  .b-s4-btn { margin-top: calc(28.6px + 0.058 * (100cqw - 480px)); --bw: calc(111.7px + 0.05 * (100cqw - 480px)); --bh: calc(57.4px + 0.027 * (100cqw - 480px)); --bfs: calc(14.813px + 0.007 * (100cqw - 480px)); left: calc(0.05px + -0.002 * (100cqw - 480px)); }
   .s5 { min-height: calc(1231.5px + 0.682 * (100cqw - 480px)); }
   .b-s5-cur { margin-top: calc(79.6px + 0.037 * (100cqw - 480px)); font-size: calc(38.56px + 0.018 * (100cqw - 480px)); margin-left: calc(77.8px + 0.233 * (100cqw - 480px)); }
   .b-s5-team { margin-top: -1.1px; font-size: calc(28.797px + 0.013 * (100cqw - 480px)); margin-left: calc(80px + 0.233 * (100cqw - 480px)); }
@@ -437,16 +348,6 @@
   .b-s2-p1 { margin-top: calc(17.3px + 0.038 * (100cqw - 540px)); font-size: calc(13.87px + 0.006 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(27.2px + 0.055 * (100cqw - 540px)); font-size: calc(28.93px + 0.011 * (100cqw - 540px)); max-width: calc(410.54px + 0.163 * (100cqw - 540px)); left: calc(-0.05px + 0.001 * (100cqw - 540px)); }
   .b-s2-p2 { margin-top: calc(17.3px + 0.038 * (100cqw - 540px)); font-size: calc(13.87px + 0.006 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: 0px; }
-  .s3 { min-height: calc(847.6px + 0.433 * (100cqw - 540px)); }
-  .b-s3-h { margin-top: calc(65.4px + 0.023 * (100cqw - 540px)); font-size: calc(31.096px + 0.012 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: calc(0px + 0.001 * (100cqw - 540px)); }
-  .b-s3-body { margin-top: calc(22.2px + 0.048 * (100cqw - 540px)); font-size: calc(13.87px + 0.006 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(25.2px + 0.048 * (100cqw - 540px)); --bw: calc(114.7px + 0.043 * (100cqw - 540px)); --bh: calc(59px + 0.022 * (100cqw - 540px)); --bfs: calc(15.218px + 0.006 * (100cqw - 540px)); left: -0.05px; }
-  .b-s3-guide { margin-top: calc(25px + 0.048 * (100cqw - 540px)); font-size: calc(13.88px + 0.005 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: calc(-0.05px + 0.001 * (100cqw - 540px)); }
-  .s4 { min-height: calc(625px + 0.007 * (100cqw - 540px)); }
-  .b-s4-h { margin-top: calc(123.7px + 0.047 * (100cqw - 540px)); font-size: calc(30.663px + 0.011 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: calc(0px + -0.006 * (100cqw - 540px)); }
-  .b-s4-sub { margin-top: calc(1.5px + 0.002 * (100cqw - 540px)); font-size: calc(25.45px + 0.01 * (100cqw - 540px)); max-width: calc(191.078px + 0.076 * (100cqw - 540px)); left: calc(-1.5px + -0.003 * (100cqw - 540px)); }
-  .b-s4-body { margin-top: calc(29.4px + 0.058 * (100cqw - 540px)); font-size: calc(13.87px + 0.006 * (100cqw - 540px)); max-width: calc(496.8px + 0.92 * (100cqw - 540px)); left: calc(0px + -0.002 * (100cqw - 540px)); }
-  .b-s4-btn { margin-top: calc(32.1px + 0.062 * (100cqw - 540px)); --bw: calc(114.7px + 0.043 * (100cqw - 540px)); --bh: calc(59px + 0.022 * (100cqw - 540px)); --bfs: calc(15.218px + 0.006 * (100cqw - 540px)); left: -0.05px; }
   .s5 { min-height: calc(1272.4px + 0.595 * (100cqw - 540px)); }
   .b-s5-cur { margin-top: calc(81.8px + 0.03 * (100cqw - 540px)); font-size: calc(39.614px + 0.015 * (100cqw - 540px)); margin-left: calc(91.8px + 0.235 * (100cqw - 540px)); }
   .b-s5-team { margin-top: -1.1px; font-size: calc(29.59px + 0.011 * (100cqw - 540px)); margin-left: calc(94px + 0.237 * (100cqw - 540px)); }
@@ -484,16 +385,6 @@
   .b-s2-p1 { margin-top: calc(19.6px + 0.039 * (100cqw - 600px)); font-size: calc(14.2px + 0.004 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(30.5px + 0.056 * (100cqw - 600px)); font-size: calc(29.58px + 0.009 * (100cqw - 600px)); max-width: calc(420.308px + 0.124 * (100cqw - 600px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(19.6px + 0.039 * (100cqw - 600px)); font-size: calc(14.2px + 0.003 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: calc(0px + -0.018 * (100cqw - 600px)); }
-  .s3 { min-height: calc(873.6px + 0.38 * (100cqw - 600px)); }
-  .b-s3-h { margin-top: calc(66.8px + 0.02 * (100cqw - 600px)); font-size: calc(31.796px + 0.009 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: calc(0.05px + -0.001 * (100cqw - 600px)); }
-  .b-s3-body { margin-top: calc(25.1px + 0.047 * (100cqw - 600px)); font-size: calc(14.2px + 0.004 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(28.1px + 0.049 * (100cqw - 600px)); --bw: calc(117.3px + 0.035 * (100cqw - 600px)); --bh: calc(60.3px + 0.018 * (100cqw - 600px)); --bfs: calc(15.557px + 0.005 * (100cqw - 600px)); left: calc(-0.05px + 0.001 * (100cqw - 600px)); }
-  .b-s3-guide { margin-top: calc(27.9px + 0.048 * (100cqw - 600px)); font-size: calc(14.19px + 0.004 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: 0px; }
-  .s4 { min-height: calc(625.4px + 0.086 * (100cqw - 600px)); }
-  .b-s4-h { margin-top: calc(126.5px + 0.038 * (100cqw - 600px)); font-size: calc(31.353px + 0.009 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: calc(-0.35px + -0.006 * (100cqw - 600px)); }
-  .b-s4-sub { margin-top: 1.6px; font-size: calc(26.03px + 0.008 * (100cqw - 600px)); max-width: calc(195.625px + 0.058 * (100cqw - 600px)); left: calc(-1.7px + -0.003 * (100cqw - 600px)); }
-  .b-s4-body { margin-top: calc(32.9px + 0.062 * (100cqw - 600px)); font-size: calc(14.2px + 0.004 * (100cqw - 600px)); max-width: calc(552px + 0.92 * (100cqw - 600px)); left: calc(-0.1px + 0.001 * (100cqw - 600px)); }
-  .b-s4-btn { margin-top: calc(35.8px + 0.061 * (100cqw - 600px)); --bw: calc(117.3px + 0.035 * (100cqw - 600px)); --bh: calc(60.3px + 0.018 * (100cqw - 600px)); --bfs: calc(15.557px + 0.005 * (100cqw - 600px)); left: calc(-0.05px + 0.001 * (100cqw - 600px)); }
   .s5 { min-height: calc(1308.1px + 0.513 * (100cqw - 600px)); }
   .b-s5-cur { margin-top: calc(83.6px + 0.025 * (100cqw - 600px)); font-size: calc(40.506px + 0.012 * (100cqw - 600px)); margin-left: calc(105.9px + 0.238 * (100cqw - 600px)); }
   .b-s5-team { margin-top: calc(-1.1px + -0.001 * (100cqw - 600px)); font-size: calc(30.257px + 0.009 * (100cqw - 600px)); margin-left: calc(108.2px + 0.239 * (100cqw - 600px)); }
@@ -531,16 +422,6 @@
   .b-s2-p1 { margin-top: calc(23.5px + 0.024 * (100cqw - 700px)); font-size: calc(14.62px + 0.003 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(36.1px + 0.054 * (100cqw - 700px)); font-size: calc(30.46px + 0.007 * (100cqw - 700px)); max-width: calc(432.739px + 0.096 * (100cqw - 700px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(23.5px + 0.024 * (100cqw - 700px)); font-size: calc(14.53px + 0.005 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: calc(-1.8px + 0.026 * (100cqw - 700px)); }
-  .s3 { min-height: calc(911.6px + 0.337 * (100cqw - 700px)); }
-  .b-s3-h { margin-top: calc(68.8px + 0.016 * (100cqw - 700px)); font-size: calc(32.732px + 0.008 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: calc(0px + 0.001 * (100cqw - 700px)); }
-  .b-s3-body { margin-top: calc(29.8px + 0.049 * (100cqw - 700px)); font-size: calc(14.62px + 0.003 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(33px + 0.047 * (100cqw - 700px)); --bw: calc(120.8px + 0.028 * (100cqw - 700px)); --bh: calc(62.1px + 0.015 * (100cqw - 700px)); --bfs: calc(16.027px + 0.004 * (100cqw - 700px)); left: calc(0px + -0.001 * (100cqw - 700px)); }
-  .b-s3-guide { margin-top: calc(32.7px + 0.049 * (100cqw - 700px)); font-size: calc(14.61px + 0.004 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: calc(0px + -0.001 * (100cqw - 700px)); }
-  .s4 { min-height: calc(634px + 0.251 * (100cqw - 700px)); }
-  .b-s4-h { margin-top: calc(130.3px + 0.029 * (100cqw - 700px)); font-size: calc(32.276px + 0.008 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: calc(-0.9px + -0.004 * (100cqw - 700px)); }
-  .b-s4-sub { margin-top: calc(1.6px + 0.001 * (100cqw - 700px)); font-size: calc(26.8px + 0.006 * (100cqw - 700px)); max-width: calc(201.411px + 0.045 * (100cqw - 700px)); left: calc(-2.05px + -0.004 * (100cqw - 700px)); }
-  .b-s4-body { margin-top: calc(39.1px + 0.06 * (100cqw - 700px)); font-size: calc(14.62px + 0.003 * (100cqw - 700px)); max-width: calc(644px + 0.92 * (100cqw - 700px)); left: 0px; }
-  .b-s4-btn { margin-top: calc(41.9px + 0.06 * (100cqw - 700px)); --bw: calc(120.8px + 0.028 * (100cqw - 700px)); --bh: calc(62.1px + 0.015 * (100cqw - 700px)); --bfs: calc(16.027px + 0.004 * (100cqw - 700px)); left: calc(0px + -0.001 * (100cqw - 700px)); }
   .s5 { min-height: calc(1359.4px + 0.415 * (100cqw - 700px)); }
   .b-s5-cur { margin-top: calc(86.1px + 0.021 * (100cqw - 700px)); font-size: calc(41.71px + 0.01 * (100cqw - 700px)); margin-left: calc(129.7px + 0.234 * (100cqw - 700px)); }
   .b-s5-team { margin-top: calc(-1.2px + 0.001 * (100cqw - 700px)); font-size: calc(31.157px + 0.007 * (100cqw - 700px)); margin-left: calc(132.1px + 0.232 * (100cqw - 700px)); }
@@ -578,16 +459,6 @@
   .b-s2-p1 { margin-top: calc(25.1px + 0.006 * (100cqw - 768px)); font-size: calc(14.84px + 0.003 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(39.8px + 0.058 * (100cqw - 768px)); font-size: calc(30.95px + 0.006 * (100cqw - 768px)); max-width: calc(439.251px + 0.085 * (100cqw - 768px)); left: 0px; }
   .b-s2-p2 { margin-top: calc(25.1px + 0.006 * (100cqw - 768px)); font-size: calc(14.84px + 0.003 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: 0px; }
-  .s3 { min-height: calc(934.5px + 0.313 * (100cqw - 768px)); }
-  .b-s3-h { margin-top: calc(69.9px + 0.015 * (100cqw - 768px)); font-size: calc(33.259px + 0.007 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: 0.05px; }
-  .b-s3-body { margin-top: calc(33.1px + 0.048 * (100cqw - 768px)); font-size: calc(14.84px + 0.003 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: 0px; }
-  .b-s3-btn { margin-top: calc(36.2px + 0.048 * (100cqw - 768px)); --bw: calc(122.7px + 0.025 * (100cqw - 768px)); --bh: calc(63.1px + 0.012 * (100cqw - 768px)); --bfs: calc(16.279px + 0.003 * (100cqw - 768px)); left: calc(-0.05px + 0.001 * (100cqw - 768px)); }
-  .b-s3-guide { margin-top: calc(36px + 0.05 * (100cqw - 768px)); font-size: calc(14.85px + 0.003 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: calc(-0.05px + 0.001 * (100cqw - 768px)); }
-  .s4 { min-height: calc(651.1px + 0.237 * (100cqw - 768px)); }
-  .b-s4-h { margin-top: calc(132.3px + 0.027 * (100cqw - 768px)); font-size: calc(32.796px + 0.007 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: calc(-1.15px + -0.008 * (100cqw - 768px)); }
-  .b-s4-sub { margin-top: 1.7px; font-size: calc(27.23px + 0.006 * (100cqw - 768px)); max-width: calc(204.441px + 0.04 * (100cqw - 768px)); left: calc(-2.35px + -0.005 * (100cqw - 768px)); }
-  .b-s4-body { margin-top: calc(43.2px + 0.062 * (100cqw - 768px)); font-size: calc(14.84px + 0.003 * (100cqw - 768px)); max-width: calc(706.56px + 0.92 * (100cqw - 768px)); left: 0px; }
-  .b-s4-btn { margin-top: calc(46px + 0.062 * (100cqw - 768px)); --bw: calc(122.7px + 0.025 * (100cqw - 768px)); --bh: calc(63.1px + 0.012 * (100cqw - 768px)); --bfs: calc(16.279px + 0.003 * (100cqw - 768px)); left: calc(-0.05px + 0.001 * (100cqw - 768px)); }
   .s5 { min-height: calc(1387.6px + 0.342 * (100cqw - 768px)); }
   .b-s5-cur { margin-top: calc(87.5px + 0.017 * (100cqw - 768px)); font-size: calc(42.377px + 0.009 * (100cqw - 768px)); margin-left: calc(145.6px + 0.223 * (100cqw - 768px)); }
   .b-s5-team { margin-top: calc(-1.1px + -0.002 * (100cqw - 768px)); font-size: calc(31.65px + 0.007 * (100cqw - 768px)); margin-left: calc(147.9px + 0.225 * (100cqw - 768px)); }
@@ -625,16 +496,6 @@
   .b-s2-p1 { margin-top: calc(25.4px + 0.004 * (100cqw - 820px)); font-size: calc(14.99px + 0.003 * (100cqw - 820px)); max-width: calc(754.4px + 0.567 * (100cqw - 820px)); left: 0px; }
   .b-s2-h2 { margin-top: calc(42.8px + 0.058 * (100cqw - 820px)); font-size: calc(31.28px + 0.005 * (100cqw - 820px)); max-width: calc(443.691px + 0.081 * (100cqw - 820px)); left: calc(0px + 0.001 * (100cqw - 820px)); }
   .b-s2-p2 { margin-top: calc(25.4px + 0.004 * (100cqw - 820px)); font-size: calc(14.99px + 0.003 * (100cqw - 820px)); max-width: calc(754.4px + 0.567 * (100cqw - 820px)); left: 0px; }
-  .s3 { min-height: calc(950.8px + -0.23 * (100cqw - 820px)); }
-  .b-s3-h { margin-top: calc(70.7px + 0.013 * (100cqw - 820px)); font-size: calc(33.614px + 0.006 * (100cqw - 820px)); max-width: calc(754.4px + 0.92 * (100cqw - 820px)); left: calc(0.05px + -0.001 * (100cqw - 820px)); }
-  .b-s3-body { margin-top: calc(35.6px + 0.048 * (100cqw - 820px)); font-size: calc(14.99px + 0.003 * (100cqw - 820px)); max-width: calc(754.4px + 0.92 * (100cqw - 820px)); left: calc(0px + -0.001 * (100cqw - 820px)); }
-  .b-s3-btn { margin-top: calc(38.7px + 0.049 * (100cqw - 820px)); --bw: calc(124px + 0.022 * (100cqw - 820px)); --bh: calc(63.7px + 0.011 * (100cqw - 820px)); --bfs: calc(16.454px + 0.003 * (100cqw - 820px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(38.6px + 0.048 * (100cqw - 820px)); font-size: calc(15px + 0.003 * (100cqw - 820px)); max-width: calc(754.4px + 0.92 * (100cqw - 820px)); left: 0px; }
-  .s4 { min-height: calc(663.4px + 0.223 * (100cqw - 820px)); }
-  .b-s4-h { margin-top: calc(133.7px + 0.024 * (100cqw - 820px)); font-size: calc(33.146px + 0.006 * (100cqw - 820px)); max-width: calc(754.4px + 0.92 * (100cqw - 820px)); left: calc(-1.55px + -0.006 * (100cqw - 820px)); }
-  .b-s4-sub { margin-top: 1.7px; font-size: calc(27.52px + 0.005 * (100cqw - 820px)); max-width: calc(206.508px + 0.038 * (100cqw - 820px)); left: calc(-2.6px + -0.004 * (100cqw - 820px)); }
-  .b-s4-body { margin-top: calc(46.4px + 0.06 * (100cqw - 820px)); font-size: calc(14.99px + 0.003 * (100cqw - 820px)); max-width: calc(754.4px + 0.567 * (100cqw - 820px)); left: calc(0px + -0.007 * (100cqw - 820px)); }
-  .b-s4-btn { margin-top: calc(49.2px + 0.062 * (100cqw - 820px)); --bw: calc(124px + 0.022 * (100cqw - 820px)); --bh: calc(63.7px + 0.011 * (100cqw - 820px)); --bfs: calc(16.454px + 0.003 * (100cqw - 820px)); left: 0px; }
   .s5 { min-height: calc(1405.4px + 0.307 * (100cqw - 820px)); }
   .b-s5-cur { margin-top: calc(88.4px + 0.015 * (100cqw - 820px)); font-size: calc(42.828px + 0.008 * (100cqw - 820px)); margin-left: calc(157.2px + 0.225 * (100cqw - 820px)); }
   .b-s5-team { margin-top: -1.2px; font-size: calc(31.988px + 0.006 * (100cqw - 820px)); margin-left: calc(159.6px + 0.225 * (100cqw - 820px)); }
@@ -672,16 +533,6 @@
   .b-s2-p1 { margin-top: calc(25.7px + 0.004 * (100cqw - 900px)); font-size: calc(15.21px + 0.002 * (100cqw - 900px)); max-width: calc(799.757px + 0.114 * (100cqw - 900px)); left: calc(0px + -0 * (100cqw - 900px)); }
   .b-s2-h2 { margin-top: calc(47.4px + 0.056 * (100cqw - 900px)); font-size: calc(31.72px + 0.005 * (100cqw - 900px)); max-width: calc(450.203px + 0.064 * (100cqw - 900px)); left: calc(0.05px + -0.001 * (100cqw - 900px)); }
   .b-s2-p2 { margin-top: calc(25.7px + 0.004 * (100cqw - 900px)); font-size: calc(15.21px + 0.002 * (100cqw - 900px)); max-width: calc(799.757px + 0.114 * (100cqw - 900px)); left: calc(0px + -0 * (100cqw - 900px)); }
-  .s3 { min-height: calc(932.4px + 0.09 * (100cqw - 900px)); }
-  .b-s3-h { margin-top: calc(71.7px + 0.01 * (100cqw - 900px)); font-size: calc(34.088px + 0.005 * (100cqw - 900px)); max-width: calc(828px + 0.625 * (100cqw - 900px)); left: calc(0px + -0 * (100cqw - 900px)); }
-  .b-s3-body { margin-top: calc(39.4px + 0.049 * (100cqw - 900px)); font-size: calc(15.21px + 0.002 * (100cqw - 900px)); max-width: calc(828px + 0.749 * (100cqw - 900px)); left: calc(-0.05px + 0 * (100cqw - 900px)); }
-  .b-s3-btn { margin-top: calc(42.6px + 0.048 * (100cqw - 900px)); --bw: calc(125.8px + 0.018 * (100cqw - 900px)); --bh: calc(64.6px + 0.01 * (100cqw - 900px)); --bfs: calc(16.684px + 0.002 * (100cqw - 900px)); left: 0px; }
-  .b-s3-guide { margin-top: calc(42.4px + 0.048 * (100cqw - 900px)); font-size: calc(15.21px + 0.002 * (100cqw - 900px)); max-width: calc(828px + 0.804 * (100cqw - 900px)); left: calc(0px + 0 * (100cqw - 900px)); }
-  .s4 { min-height: calc(681.2px + 0.205 * (100cqw - 900px)); }
-  .b-s4-h { margin-top: calc(135.6px + 0.019 * (100cqw - 900px)); font-size: calc(33.612px + 0.005 * (100cqw - 900px)); max-width: calc(828px + 0.625 * (100cqw - 900px)); left: calc(-2px + -0.006 * (100cqw - 900px)); }
-  .b-s4-sub { margin-top: calc(1.7px + 0.001 * (100cqw - 900px)); font-size: calc(27.9px + 0.004 * (100cqw - 900px)); max-width: calc(209.539px + 0.03 * (100cqw - 900px)); left: calc(-2.95px + -0.005 * (100cqw - 900px)); }
-  .b-s4-body { margin-top: calc(51.2px + 0.06 * (100cqw - 900px)); font-size: calc(15.21px + 0.002 * (100cqw - 900px)); max-width: calc(799.757px + 0.114 * (100cqw - 900px)); left: calc(-0.6px + -0.008 * (100cqw - 900px)); }
-  .b-s4-btn { margin-top: calc(54.2px + 0.061 * (100cqw - 900px)); --bw: calc(125.8px + 0.018 * (100cqw - 900px)); --bh: calc(64.6px + 0.01 * (100cqw - 900px)); --bfs: calc(16.684px + 0.002 * (100cqw - 900px)); left: 0px; }
   .s5 { min-height: calc(1430px + 0.267 * (100cqw - 900px)); }
   .b-s5-cur { margin-top: calc(89.6px + 0.013 * (100cqw - 900px)); font-size: calc(43.43px + 0.006 * (100cqw - 900px)); margin-left: calc(175.2px + 0.226 * (100cqw - 900px)); }
   .b-s5-team { margin-top: calc(-1.2px + 0.001 * (100cqw - 900px)); font-size: calc(32.433px + 0.005 * (100cqw - 900px)); margin-left: calc(177.6px + 0.226 * (100cqw - 900px)); }

@@ -6,20 +6,20 @@
   <!-- Security policy in the page too: GitHub Pages ignores public/_headers -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Mediterranean Jazz Festival NYC · 6th Edition, January 2027</title>
-  <meta name="description" content="Jazz, improvisation and contemporary Mediterranean music in the heart of New York. The 6th edition of Mediterranean Jazz Festival NYC returns in January 2027.">
+  <title>Mediterranean Jazz Festival NYC · January 14 &amp; 17, 2027 · Program &amp; Tickets</title>
+  <meta name="description" content="The 6th Mediterranean Jazz Festival NYC: Solos &amp; Duos at The People’s Forum on January 14 and an evening at DROM on January 17, 2027. Program and tickets.">
   <link rel="canonical" href="https://mjfnyc.com/">
   <meta property="og:url" content="https://mjfnyc.com/">
   <meta name="theme-color" content="#0097B2">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Mediterranean Jazz Festival NYC">
-  <meta property="og:title" content="Mediterranean Jazz Festival NYC · 6th Edition, January 2027">
-  <meta property="og:description" content="Jazz, improvisation and contemporary Mediterranean music in the heart of New York.">
-  <meta property="og:image" content="https://mjfnyc.com/assets/img/og-image.png">
+  <meta property="og:title" content="Mediterranean Jazz Festival NYC · January 14 &amp; 17, 2027">
+  <meta property="og:description" content="Solos &amp; Duos at The People’s Forum (Jan 14) and an evening at DROM (Jan 17). Program and tickets.">
+  <meta property="og:image" content="https://mjfnyc.com/assets/img/og-image-2027.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mediterranean Jazz Festival NYC logo with the words 6th Edition, January 2027, New York City">
+  <meta property="og:image:alt" content="Mediterranean Jazz Festival NYC: January 14 and 17, 2027, The People’s Forum and DROM, New York City">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -30,19 +30,21 @@
   <link rel="preload" href="/assets/fonts/libre-baskerville-400-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/styles.css">
   <link rel="stylesheet" href="/assets/layout.css">
+  <link rel="stylesheet" href="/assets/program.css">
   <script src="/assets/main.js" defer></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Festival",
-    "name": "Mediterranean Jazz Festival NYC — 6th Edition",
+    "name": "Mediterranean Jazz Festival NYC 2027",
     "description": "Jazz, improvisation and contemporary Mediterranean music in the heart of New York.",
-    "startDate": "2027-01",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-17",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": { "@type": "City", "name": "New York City" },
-    "image": "https://mjfnyc.com/assets/img/og-image.png",
+    "image": "https://mjfnyc.com/assets/img/og-image-2027.png",
     "url": "https://mjfnyc.com/",
     "organizer": {
       "@type": "Organization",
@@ -51,7 +53,31 @@
       "logo": "https://mjfnyc.com/assets/img/logo-512.png",
       "email": "mjfnyc.contact@gmail.com",
       "foundingDate": "2017"
-    }
+    },
+    "subEvent": [
+      {
+        "@type": "MusicEvent",
+        "name": "Solos & Duos",
+        "startDate": "2027-01-14T19:00-05:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "image": "https://mjfnyc.com/assets/img/poster-2027-01-14.webp",
+        "location": { "@type": "Place", "name": "The People's Forum", "address": { "@type": "PostalAddress", "streetAddress": "320 W 37th Street", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" } },
+        "performer": [ { "@type": "MusicGroup", "name": "Andreas Arnold" }, { "@type": "MusicGroup", "name": "Kinan Azmeh & Kyle Sanna" }, { "@type": "MusicGroup", "name": "Manel Fortià" }, { "@type": "MusicGroup", "name": "Isaac Romagosa & Dave Juarez" } ],
+        "offers": { "@type": "Offer", "price": "30", "priceCurrency": "USD", "url": "TICKETS_JAN14_URL", "availability": "https://schema.org/InStock" }
+      },
+      {
+        "@type": "MusicEvent",
+        "name": "Mediterranean Jazz Festival NYC at DROM",
+        "startDate": "2027-01-17T18:00-05:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "image": "https://mjfnyc.com/assets/img/poster-2027-01-17.webp",
+        "location": { "@type": "Place", "name": "DROM", "address": { "@type": "PostalAddress", "streetAddress": "85 Avenue A", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" } },
+        "performer": [ { "@type": "MusicGroup", "name": "Rite of Strings" }, { "@type": "MusicGroup", "name": "Elana Sasson Quartet" }, { "@type": "MusicGroup", "name": "MJF Tribute to Ennio Morricone" } ],
+        "offers": { "@type": "Offer", "price": "35", "priceCurrency": "USD", "url": "TICKETS_JAN17_URL", "availability": "https://schema.org/InStock" }
+      }
+    ]
   }
   </script>
 </head>
@@ -64,72 +90,72 @@
       <img class="b-logo logo" src="/assets/img/logo-160.webp" srcset="/assets/img/logo-160.webp 1x, /assets/img/logo-320.webp 2x" width="80" height="80" alt="Mediterranean Jazz Fest NYC logo">
       <h1 class="b-title">Mediterranean<br>Jazz Festival <span class="circled">NYC<svg class="draw draw--ellipse" viewBox="0 0 1080 1080" aria-hidden="true" focusable="false"><path pathLength="1" d="M470 292C700 270 960 320 982 470c23 170-222 320-512 326C230 800 95 700 100 590c5-140 190-260 460-290"/></svg></span></h1>
       <p class="b-tagline">Jazz, improvisation and contemporary Mediterranean music in the heart of New York.</p>
-      <p class="b-kicker">6th Edition – January 2027 – New York City</p>
+      <p class="b-kicker">6th&nbsp;Edition&nbsp;· January 14&nbsp;&amp;&nbsp;17,&nbsp;2027&nbsp;· New&nbsp;York&nbsp;City</p>
       <p class="b-lede">Returning in January 2027, Mediterranean Jazz Festival NYC brings together artists<br>whose music moves across borders, traditions, and contemporary sound.</p>
       <div class="b-links">
-        <a class="hero-link hero-link--support" href="#support"><span class="underlined">Support the Festival<svg class="draw draw--underline" viewBox="0 0 1080 1080" aria-hidden="true" focusable="false"><path pathLength="1" d="M20 568C330 520 700 515 995 552"/></svg></span></a>
-        <a class="hero-link hero-link--contact" href="#contact">Contact us</a>
+        <a class="hero-link hero-link--support" href="#program"><span class="underlined">Program<svg class="draw draw--underline" viewBox="0 0 1080 1080" aria-hidden="true" focusable="false"><path pathLength="1" d="M20 568C330 520 700 515 995 552"/></svg></span></a>
+        <a class="hero-link hero-link--contact" href="#tickets">Get Tickets</a>
       </div>
     </div>
   </header>
 
   <main id="main">
+    <section class="section section--paper s-program" id="program" aria-labelledby="program-title">
+      <svg class="waves waves--top" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="waves__teal" d="M0 0h1440v38c-160 34-330 70-520 52S560 18 380 30 110 96 0 112z"/><path class="waves__terra" d="M-20 132C160 84 330 40 560 52s420 66 640 34 260-62 260-62" /></svg>
+      <div class="program reveal">
+        <h2 class="program__title" id="program-title">Program &amp; Tickets</h2>
+        <p class="program__dates">January 14 &amp; 17, 2027 · New York City</p>
+        <div class="events" id="tickets">
+          <article class="event" aria-labelledby="ev14-title">
+            <img class="event__poster" src="/assets/img/poster-2027-01-14-600.webp" srcset="/assets/img/poster-2027-01-14-600.webp 600w, /assets/img/poster-2027-01-14.webp 1122w" sizes="(min-width: 900px) 500px, 92vw" width="1122" height="1402" loading="lazy" decoding="async" alt="Festival poster for Solos &amp; Duos, Thursday January 14, 2027, at The People’s Forum">
+            <div class="event__body">
+              <p class="event__date"><time datetime="2027-01-14">Thursday, January 14, 2027</time></p>
+              <h3 class="event__venue" id="ev14-title">The People’s Forum</h3>
+              <p class="event__address"><a href="https://www.google.com/maps/search/?api=1&amp;query=The%20People%27s%20Forum%2C%20320%20W%2037th%20St%2C%20New%20York%2C%20NY" target="_blank" rel="noopener">320 W 37th Street, New York, NY<span class="visually-hidden"> (opens Google Maps)</span></a></p>
+              <p class="event__series">Solos &amp; Duos</p>
+              <ul class="lineup">
+              <li><span class="lineup__time">7 PM</span><span class="lineup__act">Andreas Arnold</span></li>
+              <li><span class="lineup__time">7:30 PM</span><span class="lineup__act">Kinan Azmeh &amp; Kyle Sanna</span></li>
+              <li><span class="lineup__time">8:30 PM</span><span class="lineup__act">Manel Fortià</span></li>
+              <li><span class="lineup__time">9 PM</span><span class="lineup__act">Isaac Romagosa &amp; Dave Juarez</span></li>
+              </ul>
+              <div class="event__tickets">
+              <p class="event__price">$30 advance · $35 at the door</p>
+              <a class="ticket-button" href="TICKETS_JAN14_URL" target="_blank" rel="noopener">Get Tickets<span class="visually-hidden"> for January 14 at The People’s Forum</span></a>
+              <p class="event__via">Tickets via Eventbrite</p>
+              </div>
+            </div>
+          </article>
+          <article class="event" aria-labelledby="ev17-title">
+            <img class="event__poster" src="/assets/img/poster-2027-01-17-600.webp" srcset="/assets/img/poster-2027-01-17-600.webp 600w, /assets/img/poster-2027-01-17.webp 1122w" sizes="(min-width: 900px) 500px, 92vw" width="1122" height="1402" loading="lazy" decoding="async" alt="Festival poster for Sunday January 17, 2027, at DROM">
+            <div class="event__body">
+              <p class="event__date"><time datetime="2027-01-17">Sunday, January 17, 2027</time></p>
+              <h3 class="event__venue" id="ev17-title">DROM</h3>
+              <p class="event__address"><a href="https://www.google.com/maps/search/?api=1&amp;query=DROM%2C%2085%20Avenue%20A%2C%20New%20York%2C%20NY" target="_blank" rel="noopener">85 Avenue A, New York, NY<span class="visually-hidden"> (opens Google Maps)</span></a></p>
+              <ul class="lineup">
+              <li><span class="lineup__time">6 PM</span><span class="lineup__act">Rite of Strings</span></li>
+              <li><span class="lineup__time">7:30 PM</span><span class="lineup__act">Elana Sasson Quartet</span></li>
+              <li><span class="lineup__time">9 PM</span><span class="lineup__act">MJF Tribute to Ennio Morricone</span></li>
+              </ul>
+              <div class="event__tickets">
+              <p class="event__price">$35 advance · $45 at the door</p>
+              <p class="event__note">Free admission for APAP badge holders.</p>
+              <a class="ticket-button" href="TICKETS_JAN17_URL" target="_blank" rel="noopener">Get Tickets<span class="visually-hidden"> for January 17 at DROM</span></a>
+              <p class="event__via">Tickets via DROM</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <svg class="waves waves--bottom" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="waves__teal" d="M0 150h1440V58c-150-30-300-50-470-26S640 118 450 112 150 54 0 70z"/><path class="waves__terra" d="M-20 40c220 46 420 84 650 70s390-82 600-80 230 30 230 30" /></svg>
+    </section>
+
     <section class="section section--cream s2" id="about" aria-labelledby="about-title">
       <div class="canvas reveal">
-        <h2 class="heading b-s2-h1" id="about-title">Intro</h2>
+        <h2 class="heading b-s2-h1" id="about-title">About the Festival</h2>
         <p class="body b-s2-p1">Founded in 2017, Mediterranean Jazz Festival NYC was created as a meeting point for artists connected to the Mediterranean and its wider cultural echoes. Across five editions, the festival has presented musicians from Greece, Turkey, Tunisia, France, Bulgaria, Lebanon, Spain, Italy, and beyond, offering New York audiences a vivid look into the region's many musical languages. MJF is not about preserving tradition as a museum piece. It is about what happens when tradition, improvisation, migration, memory, and contemporary creativity meet on stage.</p>
         <h3 class="subheading b-s2-h2">A festival for musical crossings</h3>
         <p class="body b-s2-p2">The Mediterranean has always been a place of movement: people, languages, rhythms, rituals, conflicts, stories, and sounds. MJF reflects that movement through music. At its core, the festival celebrates artistic freedom, cultural depth, and collaboration. It presents artists who are rooted but not confined, artists who use jazz and improvisation as open spaces for dialogue, risk, and discovery. Past editions have included concerts, one-of-a-kind collaborations, dance workshops, and film screenings, shaping the festival as a broader cultural experience rather than a standard<br>concert series.</p>
-      </div>
-    </section>
-
-    <section class="section section--cream s3" id="call-for-artists" aria-labelledby="cfa-title">
-      <div class="canvas reveal">
-        <h2 class="heading b-s3-h" id="cfa-title">Call for Artists</h2>
-        <div class="body b-s3-body">
-          <p>Applications are now open for the 6th edition of Mediterranean Jazz Festival NYC, taking place in January 2027.</p>
-          <p class="gap1">We are looking for artists and projects connected to the Mediterranean and its wider cultural echoes, with a strong focus on jazz, improvisation, contemporary music, and original creative work.</p>
-          <p>MJF welcomes projects that are rooted but not confined. Music that carries history, migration, memory, rhythm, language, and risk. Projects that do not simply represent a tradition, but move it forward.</p>
-          <p class="gap1">Application deadline: July 1st, 2026</p>
-        </div>
-        <p class="b-s3-btn"><a class="button" href="mailto:mjfnyc.contact@gmail.com?subject=Artist%20application%20%E2%80%93%20MJF%20NYC%206th%20Edition">Apply Now</a></p>
-        <div class="body b-s3-guide">
-          <h3 class="label">Application Guidelines</h3>
-          <p class="gap2"><strong>Please include:</strong></p>
-          <ul class="plain-list">
-            <li>Artist or ensemble name</li>
-            <li>Short bio</li>
-            <li>Project description</li>
-            <li>Country or cultural connection</li>
-            <li>Video or audio links (up to 3)</li>
-            <li>Website and social media links</li>
-            <li>Technical requirements</li>
-            <li>Number of musicians</li>
-            <li>Availability in January 2027</li>
-            <li>Contact information</li>
-          </ul>
-          <p class="gap2"><strong>Optional but useful:</strong></p>
-          <p class="em">Tell us why your project belongs at Mediterranean Jazz Festival NYC.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--teal s4" id="edition" aria-labelledby="edition-title">
-      <div class="canvas reveal">
-        <h2 class="heading heading--cream b-s4-h" id="edition-title">The 6th Edition January 2027</h2>
-        <p class="subheading subheading--navy b-s4-sub">- New York City</p>
-        <div class="body b-s4-body">
-          <p>After a pause, Mediterranean Jazz Festival NYC returns in January 2027 with a renewed vision and curatorial team. The 6th edition will feature a carefully selected lineup of artists whose work reflects the emotional, rhythmic, and cultural range of the Mediterranean: lyrical, raw, ancient, urban, spiritual, and experimental.</p>
-          <ul class="plain-list">
-            <li>Concerts</li>
-            <li>Special collaborations</li>
-            <li>Artist talks</li>
-            <li>Community and educational programming</li>
-            <li>Possible film, dance, and interdisciplinary events</li>
-          </ul>
-          <p>The full lineup will be announced soon.</p>
-        </div>
-        <p class="b-s4-btn"><a class="button" href="mailto:mjfnyc.contact@gmail.com?subject=Partnership%20%E2%80%93%20MJF%20NYC%206th%20Edition">Become a Partner</a></p>
       </div>
     </section>
 
@@ -168,9 +194,9 @@
 
     <section class="section section--teal s7" id="support" aria-labelledby="support-title">
       <div class="canvas reveal">
-        <h2 class="support-title" id="support-title"><span class="b-s7-k">Support the return of</span> <span class="b-s7-n">MJF NYC</span></h2>
+        <h2 class="support-title" id="support-title"><span class="b-s7-k">Support the Festival</span></h2>
         <div class="body body--cream b-s7-body">
-          <p>Mediterranean Jazz Festival NYC is currently seeking partners, sponsors, cultural institutions, foundations, and individual supporters for its 6th edition in January 2027. Support will help fund:</p>
+          <p>Mediterranean Jazz Festival NYC welcomes partners, sponsors, cultural institutions, foundations, and individual supporters. Support helps fund:</p>
           <ul class="plain-list gap3">
             <li>Artist fees</li>
             <li>Travel and accommodation</li>
@@ -181,6 +207,7 @@
             <li>New collaborative commissions</li>
           </ul>
         </div>
+        <p class="support-cta"><a class="button" href="mailto:mjfnyc.contact@gmail.com?subject=Partnership%20%E2%80%93%20MJF%20NYC">Become a Partner</a></p>
       </div>
     </section>
 
@@ -191,7 +218,7 @@
           <p>For partnerships, sponsorship, press, artist inquiries, and general information:</p>
           <address>
             <p class="gap1">Mediterranean Jazz Festival NYC</p>
-            <p class="gap1">Email: <a href="mailto:mjfnyc.contact@gmail.com">mjfnyc.contact@gmail.com</a></p>
+            <p class="gap1">Email: <a href="mailto:mjfnyc.contact@gmail.com">mjfnyc.contact@gmail.com</a><br>Instagram: <a href="INSTAGRAM_URL" rel="noopener">@INSTAGRAM_HANDLE</a></p>
             <p class="gap1 contact-city">New York City</p>
           </address>
         </div>
@@ -202,7 +229,7 @@
 
   <footer class="site-footer">
     <p>© <span data-year>2026</span> Mediterranean Jazz Festival NYC</p>
-    <p><a href="mailto:mjfnyc.contact@gmail.com">Email</a> <span aria-hidden="true">·</span> <a href="#top">Back to top</a></p>
+    <p><a href="#program">Program &amp; Tickets</a> <span aria-hidden="true">·</span> <a href="mailto:mjfnyc.contact@gmail.com">Email</a> <span aria-hidden="true">·</span> <a href="INSTAGRAM_URL" rel="noopener">Instagram</a> <span aria-hidden="true">·</span> <a href="#top">Back to top</a></p>
   </footer>
   </div>
 </body>
