@@ -53,6 +53,28 @@ empty and the deploy command as `npx wrangler deploy`.
 **C. Without a terminal.** In the Cloudflare dashboard go to *Workers & Pages → Create → Pages → Upload assets*
 and drag in the `public` folder. (Pages reads the same `_headers` file.)
 
+## Hosting on GitHub Pages (free alternative)
+
+Used while mjfnyc.com can't be moved to Cloudflare's nameservers. Free for **public** repositories.
+
+1. Repo **Settings → General → Danger Zone → Change visibility → Public**.
+2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. **Actions → Deploy to GitHub Pages → Run workflow** (afterwards it runs on every push to `main`).
+4. **Settings → Pages → Custom domain:** `mjfnyc.com` → Save.
+5. At the domain's DNS (Canva → Web domains → mjfnyc.com): switch **Connected to Canva** off, then add:
+
+   | Type | Name/Host | Value |
+   |---|---|---|
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | CNAME | www | thsouk.github.io |
+
+6. When GitHub shows the DNS check as successful, tick **Enforce HTTPS** (the certificate can take up to an hour).
+
+GitHub Pages ignores `public/_headers`, so the pages also carry their security policy in a `<meta>` tag.
+
 ## After the first deploy
 
 1. **Custom domain:** in the dashboard open the `mjfnyc` Worker → *Settings → Domains & Routes → Add → Custom domain*.
