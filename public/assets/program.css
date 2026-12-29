@@ -16,10 +16,15 @@
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
-/* ---------- Waves (decorative, drawn after the posters' ribbons) ---------- */
-.waves { display: block; width: 100%; height: clamp(56px, 10cqw, 150px); overflow: visible; }
+/* ---------- Waves (decorative, after the posters' ribbons) ----------
+   Each wave starts and ends in the colour of the neighbouring section (cream), so the
+   page flows from the hero into the program, and from the program into "About", without a hard edge. */
+.waves { display: block; width: 100%; height: clamp(124px, 16cqw, 230px); }
+.waves--top { margin-bottom: clamp(-24px, -2cqw, -8px); }
+.waves--bottom { margin-top: clamp(-24px, -2cqw, -8px); }
+.waves__cream { fill: var(--cream); }
 .waves__teal { fill: var(--poster-teal); }
-.waves__terra { fill: none; stroke: var(--poster-terra); stroke-width: clamp(10px, 1.9cqw, 26px); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.waves__terra { fill: var(--poster-terra); }
 
 /* ---------- Section ---------- */
 .s-program { overflow: hidden; }
